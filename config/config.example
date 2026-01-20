@@ -1,0 +1,6 @@
+{
+  "apiUrl": "http://localhost:3000/api",
+  "apiKey": "NO_USAR_EN_PROD",
+  "theme": "dark",
+  "debugMode": true
+}
